@@ -31,7 +31,7 @@ jobs:
     - name: Maven version
       run: |
         mkdir -p ./.mvn
-        echo '-e -B -DtrimStackTrace=false' > ./.mvn/maven.config
+        printf '%s\n' '-e' '-B' '-DtrimStackTrace=false' > ./.mvn/maven.config
         mvn --version
         mkdir -p target
 
