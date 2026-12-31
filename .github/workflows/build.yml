@@ -2,14 +2,14 @@
 
 name: Build
 
-on: 
+on:
   push:
     branches:
       - '*'
     tags:
       - 'v*'
       - 'website*'
-  pull_request
+  pull_request:
     branches:
       - '*'
 
